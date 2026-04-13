@@ -1,5 +1,5 @@
 ## 📖 Project Overview
-
+## AI BASED CALENDAR EXTRACTION
 The **Event Reminder Application** is a role‑based PHP web application that allows users to create time‑bound events and receive automated reminders, while giving administrators full control over **global events** and **AI‑generated academic calendar events**.
 
 A distinguishing feature of this project is the **admin‑controlled AI pipeline**, where academic calendars (PDFs) are uploaded, parsed, and converted into structured events — **only after explicit admin approval**.
